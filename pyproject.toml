@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "osp-marketing-tools"
+name = "iflow-mcp_osp-marketing-tools"
 version = "0.1.0"
 description = "OSP Marketing Tools using Model Context Protocol"
 authors = [
